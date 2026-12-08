@@ -291,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0386-lexicographical-numbers](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0386-lexicographical-numbers) |
 | [0743-network-delay-time](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1254-number-of-closed-islands](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/1254-number-of-closed-islands) |
@@ -464,4 +465,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1163-last-substring-in-lexicographical-order](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/1163-last-substring-in-lexicographical-order) |
+## Trie
+|  |
+| ------- |
+| [0386-lexicographical-numbers](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0386-lexicographical-numbers) |
 <!---LeetCode Topics End-->
