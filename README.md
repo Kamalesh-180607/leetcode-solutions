@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3498-reverse-degree-of-a-string](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
+| [3983-subsequence-after-one-replacement](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0986-interval-list-intersections](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0986-interval-list-intersections) |
 | [1163-last-substring-in-lexicographical-order](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/1163-last-substring-in-lexicographical-order) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3983-subsequence-after-one-replacement](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Sweep Line
 |  |
 | ------- |
