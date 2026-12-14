@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 | [2301-match-substring-after-replacement](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1765-map-of-highest-peak](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/1765-map-of-highest-peak) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -225,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1401-circle-and-rectangle-overlapping](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 | [2409-count-days-spent-together](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [2591-distribute-money-to-maximum-children](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2591-distribute-money-to-maximum-children) |
 | [3524-find-x-value-of-array-i](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/3524-find-x-value-of-array-i) |
@@ -414,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 ## Knapsack Problem
 |  |
@@ -442,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 ## Least Common Multiple
 |  |
 | ------- |
