@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0204-count-primes) |
 | [0371-sum-of-two-integers](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
 | [0523-continuous-subarray-sum](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
+| [0672-bulb-switcher-ii](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0877-stone-game) |
 | [0939-minimum-area-rectangle](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0939-minimum-area-rectangle) |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0371-sum-of-two-integers](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -302,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -336,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0386-lexicographical-numbers](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0386-lexicographical-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kamalesh-180607/leetcode-solutions/tree/master/0787-cheapest-flights-within-k-stops) |
